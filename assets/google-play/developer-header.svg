@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="2304" viewBox="0 0 4096 2304">
+  <defs>
+    <pattern id="grid" width="128" height="128" patternUnits="userSpaceOnUse">
+      <path d="M128 0H0V128" fill="none" stroke="#F4F2ED" stroke-opacity=".045" stroke-width="3"/>
+    </pattern>
+    <radialGradient id="glow" cx="76%" cy="42%" r="62%">
+      <stop offset="0" stop-color="#272821"/>
+      <stop offset=".55" stop-color="#171713"/>
+      <stop offset="1" stop-color="#11110F"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#11110F"/>
+      <stop offset=".58" stop-color="#11110F" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#11110F" stop-opacity=".72"/>
+    </linearGradient>
+  </defs>
+  <rect width="4096" height="2304" fill="#11110F"/>
+  <rect width="4096" height="2304" fill="url(#glow)"/>
+  <rect width="4096" height="2304" fill="url(#grid)"/>
+  <rect width="4096" height="2304" fill="url(#fade)"/>
+
+  <g opacity=".18" transform="translate(2610 190) scale(17)">
+    <path d="M75 19H35C24 19 18 25 18 35s7 15 18 15h23c11 0 18 7 18 16S70 81 59 81H19" fill="none" stroke="#F4F2ED" stroke-width="12" stroke-linecap="square"/>
+    <path d="M75 19H35C24 19 18 25 18 35s7 15 18 15h23c11 0 18 7 18 16S70 81 59 81H19" fill="none" stroke="#FFCB45" stroke-width="2" stroke-dasharray="5 8"/>
+  </g>
+
+  <g transform="translate(330 520)">
+    <g transform="scale(9.2)">
+      <path d="M75 19H35C24 19 18 25 18 35s7 15 18 15h23c11 0 18 7 18 16S70 81 59 81H19" fill="none" stroke="#F4F2ED" stroke-width="12" stroke-linecap="square"/>
+      <path d="M75 19H35C24 19 18 25 18 35s7 15 18 15h23c11 0 18 7 18 16S70 81 59 81H19" fill="none" stroke="#FFCB45" stroke-width="2" stroke-dasharray="5 8"/>
+    </g>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="1260" y="1010" fill="#F4F2ED" font-size="310" font-weight="700" letter-spacing="-18">Sidewalk</text>
+    <text x="2835" y="1010" fill="#FFCB45" font-size="142" font-weight="700">Co.</text>
+    <rect x="1270" y="1115" width="980" height="14" fill="#FFCB45"/>
+    <text x="1260" y="1285" fill="#A7A49D" font-size="72" font-weight="700" letter-spacing="28">MOBILE PRODUCTS</text>
+    <text x="1260" y="1580" fill="#F4F2ED" font-size="98" font-weight="400">Thoughtful Android apps</text>
+    <text x="1260" y="1705" fill="#A7A49D" font-size="74">built for everyday life.</text>
+  </g>
+
+  <g transform="translate(340 2020)">
+    <circle cx="0" cy="0" r="13" fill="#FFCB45"/>
+    <text x="48" y="24" fill="#A7A49D" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="12">BUILD · SHIP · MOVE FORWARD</text>
+  </g>
+</svg>
